@@ -1,0 +1,7 @@
+task_name	algo	run_1	run_2	run_3	run_4	run_5
+24_Conv3d_Min_Softmax.py	torch	1.08	0.993	0.999	0.997	1.05
+24_Conv3d_Min_Softmax.py	torch-compile	0.937	0.941	1.04	1.04	1.04
+68_Matmul_Min_Subtract.py	torch	1.48	1.75	1.77	1.77	1.46
+68_Matmul_Min_Subtract.py	torch-compile	1.79	1.8	1.49	1.82	1.52
+6_Conv3d_Softmax_MaxPool_MaxPool.py	torch	0.881	0.977	0.891	0.98	0.893
+6_Conv3d_Softmax_MaxPool_MaxPool.py	torch-compile	0.684	0.702	0.703	0.746	0.755

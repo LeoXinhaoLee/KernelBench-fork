@@ -17,6 +17,7 @@ import time
 import einops
 import pydra
 from pydra import Config, REQUIRED
+import pdb
 
 """
 Generate baseline time for KernelBench
@@ -233,6 +234,9 @@ def record_baseline_times(config: BaselineConfig,
     dataset = construct_problem_dataset_from_problem_dir(PROBLEM_DIR)
     num_problems = len(dataset)
     total_work = [(i, *fetch_ref_arch_from_dataset(dataset, i)) for i in list(range(1, num_problems + 1))]
+    
+    # @xh: select 3 tasks for quick eval
+    total_work = [total_work[5], total_work[23], total_work[67]]
 
     with tqdm(total=len(total_work), desc="Processing batches") as pbar:
         while len(total_work) > 0:

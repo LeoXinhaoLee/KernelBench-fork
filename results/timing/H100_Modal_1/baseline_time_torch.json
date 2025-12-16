@@ -1,0 +1,31 @@
+{
+    "level2": {
+        "6_Conv3d_Softmax_MaxPool_MaxPool.py": {
+            "mean": 0.881,
+            "std": 0.00217,
+            "min": 0.879,
+            "max": 0.899,
+            "num_trials": 100,
+            "hardware": "NVIDIA H100 80GB HBM3",
+            "device": "cuda:0"
+        },
+        "24_Conv3d_Min_Softmax.py": {
+            "mean": 1.08,
+            "std": 0.0028,
+            "min": 1.07,
+            "max": 1.09,
+            "num_trials": 100,
+            "hardware": "NVIDIA H100 NVL",
+            "device": "cuda:0"
+        },
+        "68_Matmul_Min_Subtract.py": {
+            "mean": 1.48,
+            "std": 0.00879,
+            "min": 1.47,
+            "max": 1.52,
+            "num_trials": 100,
+            "hardware": "NVIDIA H100 80GB HBM3",
+            "device": "cuda:0"
+        }
+    }
+}
